@@ -1,0 +1,6 @@
+{
+  "name": "ethereum-transaction-builder",
+  "version": "1.0.0",
+  "description": "ethereum-transaction-builder — npm package",
+  "main": "index.js"
+}
